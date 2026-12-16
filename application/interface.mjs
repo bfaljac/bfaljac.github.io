@@ -1,4 +1,4 @@
-import {installAccess} from './acces.mjs';
+import {installAccess} from './acces.mjs?v=r106-acces-3';
 import {exportResultPdf} from './export-pdf.mjs';
 import {saveBackupFile,writeBackupFile,cleanupExports,backupName} from './fichiers.mjs';
 import {readLegacy,legacyLabels,legacyQuestions,exportLegacy,importLegacy,restoreLegacy} from './legacy.mjs';
