@@ -1,7 +1,4 @@
 import {installAccess} from './acces.mjs';
-import {createAdMob} from './admob-reel.mjs';
-import {adTransitions} from './transitions-publicite.mjs';
-// Le consentement publicitaire est géré par UMP en mode TEST.
 import {exportResultPdf} from './export-pdf.mjs';
 import {saveBackupFile,writeBackupFile,cleanupExports,backupName} from './fichiers.mjs';
 import {readLegacy,legacyLabels,legacyQuestions,exportLegacy,importLegacy,restoreLegacy} from './legacy.mjs';
@@ -46,7 +43,14 @@ globalThis.s360QuestionBack=()=>{
 };
 export function createAds(adapter=null,options={}){return adTransitions({platform:globalThis.Capacitor?.isNativePlatform?.()?globalThis.Capacitor.getPlatform?.():'web',preferences:adEligibility,online:()=>globalThis.navigator?.onLine===true,adapter,...options});}
 function adEligibility(){return {adult:localStorage.getItem('s360.age18')==='yes',consent:true};}
-const nativeAds=createAdMob({capacitor:globalThis.Capacitor,preferences:adEligibility,online:()=>globalThis.navigator?.onLine===true});
+// Sur le Web, les transitions sont immédiates et ne chargent aucun module publicitaire natif.
+// Ne pas rendre le démarrage dépendant d'un SDK mobile absent du navigateur.
+const nativePlatform=globalThis.Capacitor?.isNativePlatform?.()===true;
+const [nativeAdModule,nativeTransitionModule]=nativePlatform?await Promise.all([
+ import('./admob-reel.mjs'),import('./transitions-publicite.mjs')
+]):[null,null];
+const adTransitions=nativeTransitionModule?.adTransitions??(()=>({action(){},busy:false,run(event,proceed){return proceed();}}));
+const nativeAds=nativeAdModule?.createAdMob({capacitor:globalThis.Capacitor,preferences:adEligibility,online:()=>globalThis.navigator?.onLine===true})??null;
 let ads=createAds(nativeAds?.adapter);
 export function installTestAds(adapter,options){ads=createAds(adapter,options);}
 const ad=(event,proceed)=>{const result=ads.run(event,proceed);Promise.resolve(result).then(()=>nativeAds?.prepare({allowForm:false})).catch(()=>{});return result;};
