@@ -1,0 +1,193 @@
+/* SATISFACTION 360 WEB - V0.1 RESPONSIVE */
+@media screen {
+#s360-access { width:100%; max-width:760px; font-size:clamp(0.875rem,calc(0.8rem + 0.3vw),1.0625rem); line-height:1.45; padding:clamp(10px,2vw,24px); }
+#s360-access header { padding:clamp(10px,2vw,20px); margin-bottom:12px; }
+#s360-access header img { max-width:480px; }
+#s360-access .access-card { padding:clamp(10px,2.5vw,24px); }
+#s360-access h2 { font-size:clamp(1.1875rem,calc(1rem + 0.6vw),1.625rem); margin-bottom:12px; line-height:1.25; }
+#s360-access .access-card p { margin-bottom:10px; line-height:1.45; }
+#s360-access label { margin:10px 0 6px; }
+#s360-access input { font-size:1.125rem; min-height:44px; padding:8px; }
+#s360-access button { font-size:0.9375rem; min-height:44px; padding:10px; margin:10px 0; }
+#s360-access .access-note { font-size:0.875rem; padding-top:10px; }
+}
+@media screen and (max-width:380px) {
+#s360-access { padding:8px; }
+#s360-access header { padding:10px 8px; margin-bottom:8px; }
+#s360-access .access-card { padding:10px; border-radius:14px; }
+#s360-access .access-card p { margin-bottom:8px; line-height:1.4; }
+#s360-access h2 { margin-bottom:10px; }
+}
+
+/* SATISFACTION 360 WEB - V0.2 OPTIMISATION */
+@media screen {
+#s360-access { padding-top:max(8px,env(safe-area-inset-top,0px)); padding-bottom:max(24px,env(safe-area-inset-bottom,0px)); padding-left:max(clamp(8px,2vw,24px),env(safe-area-inset-left,0px)); padding-right:max(clamp(8px,2vw,24px),env(safe-area-inset-right,0px)); }
+#s360-access header { padding:8px 10px; margin-bottom:8px; }
+#s360-access header img { max-width:380px; }
+#s360-access header p { margin:5px 0 0; }
+#s360-access .access-card p { margin-bottom:8px; }
+#s360-access .access-card p.access-long > strong { max-width:none; margin-bottom:6px; }
+#s360-access input { max-width:320px; margin-inline:auto; }
+#s360-access button { max-width:420px; margin-inline:auto; }
+#s360-access footer { margin-top:12px; }
+}
+@media screen and (max-width:480px) {
+#s360-access header img { max-width:300px; }
+#s360-access .access-card p { margin-bottom:6px; }
+}
+@media screen and (orientation:landscape) and (max-height:500px) {
+#s360-access header { padding:6px 8px; margin-bottom:6px; }
+#s360-access header img { max-width:260px; }
+#s360-access .access-card { padding:12px; }
+#s360-access .access-card p { margin-bottom:6px; }
+}
+
+/* SATISFACTION 360 WEB - V0.3 FOND ET ESPACEMENTS */
+@media screen {
+#s360-access { background:transparent; min-height:100dvh; padding-bottom:max(12px,env(safe-area-inset-bottom,0px)); }
+#s360-access footer { margin:10px 8px 0; }
+}
+
+/* SATISFACTION 360 WEB - V0.5 HARMONISATION GENERALE */
+@media screen {
+main#app, main#app.home-screen, main#app.results, main#app:not(.home-screen):not(.results) { background:transparent!important; background-image:none!important; }
+main#app .wave { display:none!important; }
+}
+
+/* SATISFACTION 360 WEB - V0.6 CHOIX DU BILAN */
+@media screen {
+main#app.profile-screen:has(> .selected-profile) > button.primary { display:block; width:100%; max-width:420px; min-height:54px; margin:14px auto; font-size:16px; text-align:center; }
+main#app.profile-screen:has(> .selected-profile) > .selected-profile { margin:18px auto 26px; }
+}
+
+/* SATISFACTION 360 WEB - V0.7 QUESTIONNAIRE */
+@media screen {
+main#app.question-screen progress { display:block; width:100%; height:12px; margin:6px 0 12px; accent-color:#087da6; }
+main#app.question-screen .rating small { text-align:center; margin-top:6px; }
+main#app.question-screen .nav { gap:12px; margin-top:16px; }
+main#app.question-screen .pause-action { display:block; width:100%; max-width:320px; min-height:44px; margin:14px auto!important; text-align:center; }
+}
+@media screen and (min-width:650px) {
+main#app.question-screen .question-scales { align-items:stretch; }
+}
+
+/* SATISFACTION 360 WEB - V0.8 PROGRESSION */
+@media screen {
+main#app.question-screen progress { appearance:none; -webkit-appearance:none; display:block; width:100%; height:12px!important; border:0; border-radius:8px; overflow:hidden; background:#d5e8f0; }
+main#app.question-screen progress::-webkit-progress-bar { background:#d5e8f0; border-radius:8px; }
+main#app.question-screen progress::-webkit-progress-value { background:#087da6; border-radius:8px; }
+main#app.question-screen progress::-moz-progress-bar { background:#087da6; border-radius:8px; }
+}
+
+/* SATISFACTION 360 WEB - V0.9 MAQUETTE QUESTIONNAIRE */
+@media screen {
+main#app.question-screen { width:100%; max-width:800px!important; box-sizing:border-box; padding:12px; }
+main#app.question-screen .question-scales:not([hidden]) { display:grid!important; grid-template-columns:minmax(0,1fr)!important; gap:12px; }
+main#app.question-screen .rating { width:100%; box-sizing:border-box; padding:12px; border-radius:12px; }
+main#app.question-screen .rating h3 { font-size:16px; margin:6px 0 10px; text-align:center; }
+main#app.question-screen .scores { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:5px; }
+main#app.question-screen .scores.imp { grid-template-columns:repeat(5,minmax(0,1fr)); }
+main#app.question-screen .scores button { width:100%; min-width:0; min-height:44px; padding:6px 2px; font-size:15px; border-radius:8px; }
+main#app.question-screen .scores.imp button { min-height:54px; }
+main#app.question-screen .scores.imp button span { font-size:clamp(10px,1.8vw,12px); }
+main#app.question-screen .nav { margin-top:12px; }
+main#app.question-screen .nav button { min-height:50px; font-size:16px; border-radius:12px; }
+main#app.question-screen button.pause-action { width:65%; max-width:none; min-height:50px; font-size:16px; border-radius:12px; margin:12px auto!important; }
+}
+
+/* SATISFACTION 360 WEB - V0.10 POURCENTAGE */
+@media screen { main#app.question-screen .web-progress-header { display:flex; align-items:center; justify-content:space-between; gap:12px; } main#app.question-screen .web-progress-percent { color:#087da6; font-size:15px; font-weight:700; white-space:nowrap; } }
+
+/* SATISFACTION 360 WEB - V0.11 PAYSAGE COMPACT */
+@media screen and (orientation:landscape) and (min-width:650px) and (max-height:500px) {
+main#app.question-screen { max-width:960px!important; padding:8px 12px; }
+main#app.question-screen h1 { margin:4px 0; font-size:20px; }
+main#app.question-screen progress { margin:4px 0 6px; height:8px!important; }
+main#app.question-screen .question { margin:6px 0; padding:8px; }
+main#app.question-screen .question-scales:not([hidden]) { grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important; gap:8px; align-items:stretch; }
+main#app.question-screen .rating { margin:0!important; padding:8px; min-width:0; }
+main#app.question-screen .rating h3 { margin:2px 0 6px; font-size:15px; }
+main#app.question-screen .scores { gap:4px; }
+main#app.question-screen .scores button { min-height:44px; }
+main#app.question-screen .scores.imp button { min-height:54px; }
+main#app.question-screen .scores.imp button span { font-size:11px; }
+main#app.question-screen .nav { display:flex; gap:8px; margin:8px 0 0; }
+main#app.question-screen .nav button { min-height:44px; font-size:14px; }
+main#app.question-screen button.pause-action { min-height:44px; font-size:14px; margin:6px auto!important; }
+}
+
+/* SATISFACTION 360 WEB - V0.11 NAVIGATION COMPACTE */
+@media screen and (orientation:landscape) and (min-width:650px) and (max-height:500px) {
+main#app.question-screen:has(> .nav + button.pause-action) { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); column-gap:8px; align-content:start; }
+main#app.question-screen:has(> .nav + button.pause-action) > * { grid-column:1 / -1; }
+main#app.question-screen > .nav:has(+ button.pause-action) { grid-column:1; width:100%; min-width:0; margin:8px 0!important; align-self:center; }
+main#app.question-screen > .nav > button { flex:1; min-width:0; }
+main#app.question-screen > .nav + button.pause-action { grid-column:2; width:100%; max-width:none; min-width:0; margin:8px 0!important; align-self:center; }
+}
+
+/* SATISFACTION 360 WEB - V0.12 ACCUEIL PAYSAGE */
+@media screen and (orientation:landscape) and (min-width:650px) and (max-height:500px) {
+main#app.home-screen { display:grid!important; grid-template-columns:minmax(0,44fr) minmax(0,56fr); grid-template-rows:auto auto; column-gap:18px; row-gap:6px; align-items:start; align-content:start; width:100%; max-width:1100px!important; padding:12px; box-sizing:border-box; }
+main#app.home-screen > .hero-link { grid-column:1; grid-row:1 / 3; width:100%!important; max-width:none!important; min-width:0; margin:0!important; padding:0!important; align-self:start; }
+main#app.home-screen .hero { display:block; width:100%!important; height:auto!important; max-height:270px; object-fit:contain; border-radius:12px; }
+main#app.home-screen > .intro { grid-column:2; grid-row:1; width:100%; margin:0!important; padding:6px 0; font-size:14px!important; line-height:1.4; text-align:center; }
+main#app.home-screen > .home-actions { grid-column:2; grid-row:2; width:100%!important; max-width:none!important; min-width:0; margin:0!important; padding:0; box-sizing:border-box; }
+main#app.home-screen .home-actions h2 { font-size:18px; margin:6px 0; }
+main#app.home-screen .home-actions p { font-size:14px; margin:6px 0; }
+main#app.home-screen .home-actions > button { display:block; width:100%; min-height:44px; margin:6px 0; font-size:14px; }
+main#app.home-screen .home-actions progress { display:block; width:100%; height:10px; margin:4px 0 8px; accent-color:#087da6; }
+main#app.home-screen .home-tools { margin-top:8px; }
+main#app.home-screen .home-notice { display:block; margin-top:8px; font-size:11px; }
+}
+
+/* SATISFACTION 360 WEB - V0.13 ACCUEIL PAYSAGE EQUILIBRE */
+@media screen and (orientation:landscape) and (min-width:650px) and (max-height:500px) {
+main#app.home-screen { grid-template-columns:minmax(0,44fr) minmax(0,56fr); grid-template-rows:auto; gap:6px 16px; padding:10px 12px; align-items:start; }
+main#app.home-screen > .hero-link { grid-column:1; grid-row:1 / 6; align-self:start; }
+main#app.home-screen .hero { max-height:250px; }
+main#app.home-screen > .intro { grid-column:2; grid-row:1; font-size:15px!important; padding:8px; background:white; border-radius:10px; }
+main#app.home-screen > .home-actions { display:contents!important; }
+main#app.home-screen .home-actions > * { grid-column:2; min-width:0; margin:0!important; }
+main#app.home-screen .home-actions > h2 { font-size:20px; padding:6px 0; }
+main#app.home-screen .home-actions > p { font-size:14px; padding:2px 0; }
+main#app.home-screen .home-actions > button { width:100%; min-height:44px; margin:0!important; font-size:14px; }
+main#app.home-screen .home-actions > small:not(.home-notice) { text-align:right; font-weight:bold; color:#087da6; }
+main#app.home-screen .home-actions > progress { appearance:none; -webkit-appearance:none; width:100%; height:10px!important; border:0; border-radius:8px; overflow:hidden; background:#d5e8f0; }
+main#app.home-screen progress::-moz-progress-bar { background:#087da6; border-radius:8px; }
+main#app.home-screen progress::-webkit-progress-bar { background:#d5e8f0; }
+main#app.home-screen progress::-webkit-progress-value { background:#087da6; border-radius:8px; }
+main#app.home-screen .home-actions > .home-tools { grid-column:1; grid-row:6 / span 4; width:100%; padding:0; }
+main#app.home-screen .home-tools button { min-height:44px; margin:3px 0; font-size:14px; }
+main#app.home-screen .home-actions > .home-notice { grid-column:2; font-size:11px; text-align:center; padding:4px 0; }
+}
+
+/* SATISFACTION 360 WEB - V0.14 PAYSAGE INTEGRAL */
+@media screen and (orientation:landscape) and (min-width:650px) and (max-height:500px) {
+main#app.question-screen { padding:5px 10px!important; row-gap:0!important; }
+main#app.question-screen > header { grid-column:1!important; margin:0!important; padding:4px 8px!important; min-height:0!important; align-self:center; }
+main#app.question-screen > h1 { grid-column:2!important; margin:0!important; padding:0!important; font-size:17px!important; line-height:1.2!important; align-self:center; }
+main#app.question-screen .brandtitle { font-size:15px!important; }
+main#app.question-screen .brandtag { display:none!important; }
+main#app.question-screen .web-progress-header { margin:3px 0 0!important; line-height:1.1!important; }
+main#app.question-screen progress { height:6px!important; margin:3px 0!important; }
+main#app.question-screen .question { margin:3px 0!important; padding:6px 8px!important; }
+main#app.question-screen .question h2 { font-size:16px!important; margin:0 0 3px!important; line-height:1.2!important; }
+main#app.question-screen .question p { font-size:12px!important; line-height:1.25!important; margin:3px 0!important; }
+main#app.question-screen .question .reflection { padding:6px!important; margin:4px 0 0!important; }
+main#app.question-screen .rating { padding:6px 8px!important; }
+main#app.question-screen .rating h3 { margin:0 0 4px!important; font-size:14px!important; line-height:1.2!important; }
+main#app.question-screen .scores button { min-height:44px!important; padding:3px 2px!important; margin:0!important; }
+main#app.question-screen .scores.imp button { min-height:54px!important; }
+main#app.question-screen .rating small { margin:3px 0 0!important; font-size:11px!important; line-height:1.2!important; }
+main#app.question-screen > .nav:has(+ button.pause-action), main#app.question-screen > .nav + button.pause-action { margin:5px 0 0!important; }
+main#app.question-screen .nav button, main#app.question-screen button.pause-action { min-height:44px!important; padding:4px!important; }
+}
+
+/* SATISFACTION 360 WEB - V0.14 NAVIGATION HARMONISEE */
+@media screen and (orientation:landscape) and (min-width:650px) and (max-height:500px) {
+main#app.question-screen .nav button, main#app.question-screen button.pause-action { height:44px!important; min-height:44px!important; max-height:44px!important; box-sizing:border-box!important; padding:4px 8px!important; align-self:center!important; line-height:1.2!important; }
+}
+
+/* WEB-CONFIRMATION-R106 */ main#app.web-confirm-screen{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px!important;max-width:740px!important;margin:16px auto!important;padding:20px!important;background:#fff!important;border:1px solid #d5e4ec;border-radius:18px;box-sizing:border-box;} main#app.web-confirm-screen>header,main#app.web-confirm-screen>h1,main#app.web-confirm-screen>p{grid-column:1/-1;} main#app.web-confirm-screen>h1{text-align:center;margin:8px 0!important;} main#app.web-confirm-screen>p{text-align:center;background:#fff8eb;color:#624a20;padding:20px!important;border:1px solid #ead9b5;border-radius:12px;line-height:1.6;margin:0!important;} main#app.web-confirm-screen>p::before{content:'\26A0';display:block;font-size:28px;color:#a66b19;margin-bottom:8px;} main#app.web-confirm-screen>button{width:100%!important;min-width:0!important;min-height:60px!important;height:100%!important;margin:0!important;padding:10px!important;white-space:normal!important;line-height:1.3!important;box-sizing:border-box;} @media(max-width:480px){main#app.web-confirm-screen{width:calc(100% - 24px)!important;padding:14px!important;gap:12px!important;grid-template-columns:1fr;} main#app.web-confirm-screen>button{min-height:50px!important;}}
+
+/* WEB-CONFIRMATION-COMPACT */ main#app.web-confirm-screen{height:auto!important;min-height:0!important;max-height:none!important;align-content:start!important;align-items:start!important;grid-auto-rows:max-content!important;grid-template-rows:none!important;background:#fff!important;background-image:none!important;gap:16px!important;} main#app.web-confirm-screen>header{height:auto!important;min-height:0!important;} main#app.web-confirm-screen>h1{height:auto!important;min-height:0!important;} main#app.web-confirm-screen>p{height:auto!important;min-height:0!important;padding:16px!important;} main#app.web-confirm-screen>button{height:50px!important;min-height:50px!important;max-height:50px!important;} @media(max-width:480px){main#app.web-confirm-screen>button{height:auto!important;max-height:none!important;min-height:50px!important;}}

@@ -1,0 +1,27 @@
+#s360-access{max-width:520px;margin:auto;padding: max(16px,env(safe-area-inset-top)) 16px 24px;min-height:100vh;background:linear-gradient(160deg,#edf8fc,#f4faff 65%,#eaf5ee);color:#07517a;font:16px/1.5 Arial,sans-serif;box-sizing:border-box}#s360-access[hidden]{display:none!important}#s360-access header{margin:0 0 16px;padding:18px 12px;text-align:center;background:white;border-radius:18px}#s360-access header img{width:100%;max-width:420px;height:auto;display:block;margin:auto}#s360-access header p{font-style:italic;margin:8px 0 0}#s360-access .access-card{background:white;border-radius:20px;padding:20px;box-shadow:0 5px 24px #07517a12}#s360-access h2{font-size:24px;line-height:1.2;text-align:center;margin:0 0 16px}#s360-access p{margin:0 0 14px}#s360-access label{display:block;font-weight:600;margin:16px 0 12px}#s360-access input{display:block;width:100%;border:1px solid #a6bfcf;border-radius:12px;padding:12px;margin-top:6px;font:22px Arial,sans-serif;letter-spacing:4px;text-align:center;color:#07517a;background:#f8fcff}#s360-access button{display:block;width:100%;margin:12px 0;white-space:normal;line-height:1.35;font-size:16px;font-weight:600}#s360-access .access-primary{background:#007eb9;color:white}#s360-access .access-secondary{background:white;border:1px solid #a6bfcf;color:#07517a}#s360-access .access-note{border-top:1px solid #d5e5ee;padding-top:16px;font-size:14px;color:#526779}#s360-access .access-recovery{background:#eaf5fc;padding:18px 8px;border-radius:12px;font-size:clamp(18px,5vw,25px);overflow-wrap:anywhere}#s360-access footer{text-align:center;font-style:italic;font-size:14px;margin:20px 8px;color:#42647a}
+
+#s360-access{padding-bottom:calc(48px + env(safe-area-inset-bottom,0px));min-height:100dvh}#s360-access .access-card p,#s360-access label{text-align:center}#s360-access input{box-sizing:border-box}#s360-access .access-error{color:#a32222;background:#fff2f2;border-radius:10px;padding:10px;font-weight:600}#s360-access .access-toggle{font-size:14px;margin-top:0}#s360-access footer{margin-bottom:16px;line-height:1.5;text-wrap:balance}
+
+@media screen { #s360-access { padding-top:max(24px,calc(env(safe-area-inset-top,0px) + 12px)); padding-bottom:max(32px,calc(env(safe-area-inset-bottom,0px) + 24px)); min-height:100dvh; } #s360-access input { scroll-margin-block:24px; } }
+
+#s360-access .access-countdown{display:block;text-align:center;margin:12px 0;padding:12px;font-size:18px;line-height:1.4}
+
+@media screen {
+ #s360-access .access-card, #s360-access .access-card p, #s360-access .access-card p.access-long, #s360-access .access-card label, #s360-access .access-recovery {text-align:center;line-height:1.55;overflow-wrap:break-word;}
+ #s360-access .access-card p:last-child {margin-bottom:0;}
+}
+
+/* R10.4 : mise en valeur de la phrase de confidentialité. */
+@media screen {
+ #s360-access .access-card p.access-long > strong {display:block;max-width: 18em;margin:0 auto 10px;text-wrap:balance;}
+}
+
+/* R10.4 : équilibre typographique des blocs de protection. */
+@media screen {
+ #s360-access .access-card p, #s360-access .access-card label, #s360-access .access-card h2 {text-wrap:balance;}
+ #s360-access .access-card p {margin-inline:auto;}
+ #s360-access .access-card p.access-long {text-wrap:balance;}
+ #s360-access .access-card button {text-wrap:balance;}
+}
+
+#s360-access header img{width:min(100%,260px);height:auto;}
