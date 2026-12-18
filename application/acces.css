@@ -25,3 +25,44 @@
 }
 
 #s360-access header img{width:min(100%,260px);height:auto;}
+
+/* V17 privacy */
+#s360-access .s360-privacy-v17{background:#edf6ed;border-radius:16px;padding:16px;display:grid;gap:12px;text-align:center;color:#234b2a}#s360-access .s360-privacy-v17 svg{width:36px;height:36px;margin:auto;fill:none;stroke:#398345;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}#s360-access .s360-privacy-v17 p{margin:0;text-align:center}#s360-access .s360-privacy-v17 .privacy-strong{font-size:18px;font-weight:700;color:#286b35;line-height:1.35}#s360-access .s360-privacy-v17 .privacy-body{border-top:1px solid #c6ddc9;padding-top:12px;font-size:15px;line-height:1.45}
+
+#s360-access .s360-privacy-v17{margin:0 0 16px;}
+
+/* Android code 7 : nouvelle présentation de la première utilisation Web uniquement. */
+@media screen {
+ body:has(#s360-access:not([hidden]) > .access-first-use) {
+  background:linear-gradient(160deg,#edf8fc 0%,#f4faff 55%,#eaf5ee 100%) fixed;
+ }
+ #s360-access .access-first-use {
+  border-radius:20px;
+ }
+ #s360-access .access-first-use > h2 {
+  color:#07517a;
+  text-align:center;
+  margin-bottom:clamp(16px,2.5vw,24px);
+ }
+ #s360-access .access-first-use > p.welcome-introduction,
+ #s360-access .access-first-use > p.welcome-emphasis,
+ #s360-access .access-first-use > p.welcome-conclusion {
+  text-align:center;
+  margin:0 auto 14px;
+  line-height:1.55;
+ }
+ #s360-access .access-first-use > p.welcome-emphasis {font-weight:700;}
+ #s360-access .access-first-use > p.welcome-conclusion {font-weight:700;color:#286b35;}
+ #s360-access .access-first-use .welcome-divider {
+  border:0;border-top:1px solid #c8dce2;margin:20px 0;
+ }
+ #s360-access .access-first-use .s360-privacy-code7 {
+  background:#edf6ed;color:#234b2a;border-radius:16px;
+  padding:clamp(14px,2.5vw,20px);margin:0 0 16px;
+ }
+ #s360-access .access-first-use .s360-privacy-code7 p {
+  margin:0;text-align:center;line-height:1.55;
+ }
+ #s360-access .access-first-use .s360-privacy-code7 em {font-style:italic;}
+ #s360-access .access-first-use > p {text-align:center;line-height:1.55;margin-bottom:12px;}
+}

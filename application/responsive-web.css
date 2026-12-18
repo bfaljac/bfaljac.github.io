@@ -191,3 +191,47 @@ main#app.question-screen .nav button, main#app.question-screen button.pause-acti
 /* WEB-CONFIRMATION-R106 */ main#app.web-confirm-screen{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px!important;max-width:740px!important;margin:16px auto!important;padding:20px!important;background:#fff!important;border:1px solid #d5e4ec;border-radius:18px;box-sizing:border-box;} main#app.web-confirm-screen>header,main#app.web-confirm-screen>h1,main#app.web-confirm-screen>p{grid-column:1/-1;} main#app.web-confirm-screen>h1{text-align:center;margin:8px 0!important;} main#app.web-confirm-screen>p{text-align:center;background:#fff8eb;color:#624a20;padding:20px!important;border:1px solid #ead9b5;border-radius:12px;line-height:1.6;margin:0!important;} main#app.web-confirm-screen>p::before{content:'\26A0';display:block;font-size:28px;color:#a66b19;margin-bottom:8px;} main#app.web-confirm-screen>button{width:100%!important;min-width:0!important;min-height:60px!important;height:100%!important;margin:0!important;padding:10px!important;white-space:normal!important;line-height:1.3!important;box-sizing:border-box;} @media(max-width:480px){main#app.web-confirm-screen{width:calc(100% - 24px)!important;padding:14px!important;gap:12px!important;grid-template-columns:1fr;} main#app.web-confirm-screen>button{min-height:50px!important;}}
 
 /* WEB-CONFIRMATION-COMPACT */ main#app.web-confirm-screen{height:auto!important;min-height:0!important;max-height:none!important;align-content:start!important;align-items:start!important;grid-auto-rows:max-content!important;grid-template-rows:none!important;background:#fff!important;background-image:none!important;gap:16px!important;} main#app.web-confirm-screen>header{height:auto!important;min-height:0!important;} main#app.web-confirm-screen>h1{height:auto!important;min-height:0!important;} main#app.web-confirm-screen>p{height:auto!important;min-height:0!important;padding:16px!important;} main#app.web-confirm-screen>button{height:50px!important;min-height:50px!important;max-height:50px!important;} @media(max-width:480px){main#app.web-confirm-screen>button{height:auto!important;max-height:none!important;min-height:50px!important;}}
+
+/* WEB V17 - accueil paysage, bannière entière et accès découverte */
+@media screen and (orientation:landscape) and (min-width:650px) and (max-height:500px){
+main#app.home-screen{grid-template-columns:minmax(0,44fr) minmax(0,56fr);grid-template-rows:auto;align-items:start;}
+main#app.home-screen>.hero-link{grid-column:1;grid-row:1;}
+main#app.home-screen>.intro{grid-column:1;grid-row:2;}
+main#app.home-screen>.home-actions{display:grid!important;grid-column:2;grid-row:1 / span 2;}
+main#app.home-screen>.home-actions>*{grid-column:auto;grid-row:auto;}
+}
+
+/* Catalogue code 6 : bannière originale, masquage du seul bandeau d'appel obsolète. */
+@media screen {
+main#app.home-screen > section.original-banner{width:100%!important;max-width:none!important;min-height:0!important;height:auto!important;aspect-ratio:1536 / 865!important;overflow:hidden!important;align-self:start;}
+main#app.home-screen > section.original-banner > img.hero{display:block;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;object-position:top center;}
+html body main.home-screen button.home-more.home-more::before,html body main.home-screen button.home-more.home-more::after{content:'✦';color:#75449a!important;-webkit-text-fill-color:#75449a!important;}
+html body main.home-screen .home-tools .home-data :is(.action-words,.action-words strong,.action-chevron,.action-icon){color:#075b99!important;}
+html body main.home-screen .home-tools .home-data .action-icon{background:#e8f4fc!important;}
+main.discovery-screen .discovery-slogan{color:#397b29;font-weight:700;text-align:center;line-height:1.55;margin:18px auto;}
+}
+
+/* WEB V17 CODE7 — cadre de lecture sur grand écran, sans modifier le mobile. */
+@media screen and (min-width: 700px) and (min-height: 501px) {
+  html body main#app:not([hidden]), html body #s360-access:not([hidden]) {
+    width: calc(100% - 48px) !important;
+    max-width: 600px !important;
+    margin: 24px auto !important;
+    padding: 24px !important;
+    min-height: calc(100dvh - 48px) !important;
+    border: 1px solid #c5dbe4;
+    border-radius: 24px;
+    background: #f9fcfd !important;
+    box-shadow: 0 8px 30px #17476315;
+    box-sizing: border-box;
+  }
+  html body main#app.discovery-screen, html body main#app.instructions-screen {
+    background: #fff !important;
+    line-height: 1.65;
+  }
+  html body main#app:is(.results,.question-screen,.web-confirm-screen) {
+    max-width: 760px !important;
+  }
+  html body main#app.web-confirm-screen { min-height: 0 !important; }
+  html body #s360-access:not([hidden]) { background: linear-gradient(160deg,#edf8fc,#f4faff 65%,#eaf5ee) !important; }
+}

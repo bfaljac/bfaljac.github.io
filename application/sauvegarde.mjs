@@ -20,4 +20,4 @@ else if(history.length>20)throw Error('Sélection des bilans à conserver requis
 return validate(data,{schema:1,history,draft,pending});}
 
 export const exportBackup=(data,state,password)=>encryptPayload(validate(data,state),password);
-export async function importBackup(data,file,password){return validate(data,await decryptPayload(file,password));}
+export async function importBackup(data,file,password){try{return validate(data,await decryptPayload(file,password));}catch(e){if(e.message==='Mot de passe incorrect ou fichier altéré'||e.message==='Mot de passe : 8 caractères minimum')throw e;throw Error('Choisissez un fichier de sauvegarde valide (8 Mo maximum).');}}
